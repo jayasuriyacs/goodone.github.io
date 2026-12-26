@@ -329,3 +329,5 @@ html{scroll-behavior:auto}
 .area-group h4{margin:0 0 10px;font-family:var(--font-head);font-weight:600;font-size:.95rem;letter-spacing:.16em;text-transform:uppercase;color:var(--flame-2)}
 .hours td:last-child{text-align:right;color:var(--text-dim)}
 @keyframes sweep{from{background-position:130% 0}to{background-position:-30% 0}}
+.quote-note{display:flex;align-items:flex-start;gap:10px;margin:-8px 0 26px;max-width:560px;font-size:.92rem;line-height:1.5;color:var(--text-dim)}
+.quote-note::before{content:"";flex:none;width:8px;height:8px;margin-top:.5em;background:var(--flame-grad);transform:rotate(45deg)}
