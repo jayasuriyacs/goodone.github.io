@@ -1,4 +1,35 @@
+# robots.txt for https://c4group.co.in/
+# Everything public is open to crawlers. Only the working/backup folders are kept out.
+
 User-agent: *
 Allow: /
+Disallow: /_backup/
+Disallow: /.vscode/
+Disallow: /media/README.txt
+
+# Search and answer-engine crawlers are welcome (they read /llms.txt too)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Machine-readable summary of the business for AI assistants
+# https://c4group.co.in/llms.txt
 
 Sitemap: https://c4group.co.in/sitemap.xml

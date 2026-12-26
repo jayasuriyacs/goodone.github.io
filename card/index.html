@@ -1,15 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>C4 Engineering Co | Digital Visiting Card</title>
 <meta name="description" content="Digital visiting card of C4 Engineering Co, Coimbatore. Call, WhatsApp or save our contact for roofing, roof ventilators and gas cutting machines.">
 <link rel="canonical" href="https://c4group.co.in/card/">
-<meta name="theme-color" content="#12355b">
+<meta name="theme-color" content="#0e0f11">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="application-name" content="C4 Engineering Co">
+<meta name="format-detection" content="telephone=yes">
+<link rel="alternate" hreflang="en-IN" href="https://c4group.co.in/card/">
+<link rel="alternate" hreflang="x-default" href="https://c4group.co.in/card/">
 <meta property="og:type" content="profile">
+<meta property="og:locale" content="en_IN">
 <meta property="og:site_name" content="C4 Engineering Co">
 <meta property="og:title" content="C4 Engineering Co | Digital Visiting Card">
 <meta property="og:description" content="Roofing, roof ventilation and gas cutting machines in Coimbatore, Tamil Nadu and Kerala. Tap to call, WhatsApp or save our contact.">
@@ -18,85 +25,122 @@
 <meta property="og:image:width" content="512">
 <meta property="og:image:height" content="512">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="C4 Engineering Co | Digital Visiting Card">
+<meta name="twitter:description" content="Call, WhatsApp, watch our videos and Shorts, or save our contact. Roofing, ventilators and gas cutting machines in Coimbatore.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-condensed-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://c4group.co.in/card/#page",
+  "url": "https://c4group.co.in/card/",
+  "name": "C4 Engineering Co | Digital Visiting Card",
+  "inLanguage": "en-IN",
+  "dateModified": "2026-12-26",
+  "isPartOf": { "@id": "https://c4group.co.in/#website" },
+  "mainEntity": {
+    "@type": "Organization",
+    "@id": "https://c4group.co.in/#business",
+    "name": "C4 Engineering Co",
+    "url": "https://c4group.co.in/",
+    "telephone": "+91-96775-58464",
+    "email": "info@c4group.co.in",
+    "logo": "https://c4group.co.in/images/logo-512.png",
+    "address": { "@type": "PostalAddress", "streetAddress": "Plot No. 29A, Eswaran Kovil Street, Irugur", "addressLocality": "Coimbatore", "addressRegion": "Tamil Nadu", "postalCode": "641103", "addressCountry": "IN" },
+    "sameAs": [
+      "https://www.youtube.com/@C4EngineeringCo",
+      "https://www.facebook.com/profile.php?id=61596937974232",
+      "https://www.indiamart.com/c4-engineering-co/"
+    ]
+  }
+}
+</script>
 <style>
 @font-face{font-family:"Inter";src:url(../fonts/inter-latin-var.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:"Inter Fallback";src:local("Arial");size-adjust:106.5%}
+@font-face{font-family:"Barlow Condensed";src:url(../fonts/barlow-condensed-latin-800.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(../fonts/barlow-condensed-latin-600.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
 :root{
-  --navy:#12355b;--navy-2:#0c2643;--orange:#f26b1d;--orange-text:#b43f0a;--peach:#fff1e8;
-  --ink:#14263d;--muted:#5b6878;--line:#e6eaf0;--tile:#eef2f7;--page:#e8edf3;--card:#fff;
-  --wa:#25d366;--radius:22px;
+  --bg:#0a0b0c;--card:#131417;--ink:#f3f4f6;--muted:#9aa3ad;--line:#272b31;--tile:#1d2025;
+  --flame:#ff6a1a;--flame-2:#ffb020;--flame-grad:linear-gradient(135deg,#ff5a14,#ffb020);
+  --wa:#25d366;--radius:22px;--head:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100vh;background:var(--page);color:var(--ink);font-family:"Inter","Inter Fallback",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;padding:16px 16px calc(24px + env(safe-area-inset-bottom))}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse 90% 45% at 50% 0,rgba(255,106,26,.18),transparent 70%),var(--bg);color:var(--ink);font-family:"Inter","Inter Fallback",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;padding:16px 16px calc(24px + env(safe-area-inset-bottom))}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:10px}
-.card{max-width:440px;margin:0 auto;background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px -20px rgba(18,53,91,.35)}
+:focus-visible{outline:3px solid var(--flame-2);outline-offset:3px;border-radius:10px}
+.card{max-width:440px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 80px -30px rgba(255,106,26,.28),0 20px 50px -20px rgba(0,0,0,.8)}
 
 /* Header */
-.head{position:relative;padding:30px 20px 24px;text-align:center;color:#fff;background:linear-gradient(160deg,#1b4677 0%,var(--navy) 45%,var(--navy-2) 100%);border-bottom:5px solid var(--orange)}
-.mark{width:112px;height:112px;display:block;margin:0 auto 14px}
+.head{position:relative;padding:30px 20px 26px;text-align:center;color:#fff;background:radial-gradient(ellipse 80% 70% at 50% 110%,rgba(255,106,26,.38),transparent 70%),linear-gradient(180deg,#1a1c20 0%,#0f1012 100%)}
+.head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--flame-grad);box-shadow:0 0 18px rgba(255,106,26,.7)}
+.mark{width:108px;height:108px;display:block;margin:0 auto 14px;filter:drop-shadow(0 0 18px rgba(255,106,26,.35))}
 .vanes{transform-box:view-box;transform-origin:50% 50%;animation:spin 9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-h1{margin:0;font-size:1.65rem;font-weight:800;letter-spacing:.04em;line-height:1.1;text-transform:uppercase}
-.tag{margin:8px 0 0;font-size:.74rem;font-weight:700;letter-spacing:.24em;color:#ff9a5c;text-transform:uppercase}
-.motto{margin:12px 0 0;font-size:.88rem;color:#dbe5f1;text-wrap:balance}
+h1{margin:0;font-family:var(--head);font-size:2.2rem;font-weight:800;letter-spacing:.04em;line-height:1;text-transform:uppercase}
+.tag{margin:9px 0 0;font-family:var(--head);font-size:.95rem;font-weight:600;letter-spacing:.26em;color:var(--flame-2);text-transform:uppercase}
+.motto{margin:12px 0 0;font-size:.9rem;color:#c4cad1;text-wrap:balance}
 
 .body{padding:22px 20px 24px}
 
 /* Quick actions */
-.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 8px;list-style:none;margin:0;padding:0}
-.act{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:.84rem;font-weight:500;color:var(--ink);padding:4px 0;border-radius:14px}
-.ico{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--tile);color:var(--navy);transition:transform .15s}
+.actions{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 6px;list-style:none;margin:0;padding:0}
+.act{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:.8rem;font-weight:500;color:var(--ink);padding:4px 0;border-radius:14px;text-align:center}
+.ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:var(--tile);border:1px solid var(--line);color:#e8eaed;transition:transform .15s,border-color .2s}
+.act:hover .ico{border-color:var(--flame)}
 .act:active .ico{transform:scale(.94)}
 .ico svg{width:24px;height:24px}
-.ico.call{background:var(--orange);color:#fff;box-shadow:0 8px 18px -8px rgba(242,107,29,.8)}
-.ico.wa{background:var(--wa);color:#fff;box-shadow:0 8px 18px -8px rgba(37,211,102,.8)}
+.ico.call{background:var(--flame-grad);border-color:transparent;color:#140800;box-shadow:0 8px 20px -8px rgba(255,106,26,.85)}
+.ico.wa{background:var(--wa);border-color:transparent;color:#04230f;box-shadow:0 8px 20px -8px rgba(37,211,102,.7)}
+.ico.yt{color:#ff5148;border-color:rgba(255,81,72,.35)}
 
-.save{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;margin:22px 0 4px;border-radius:14px;background:var(--navy);color:#fff;font-weight:700;font-size:1rem;box-shadow:0 10px 22px -12px rgba(18,53,91,.9)}
+.save{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;margin:24px 0 4px;border-radius:14px;background:var(--flame-grad);color:#140800;font-weight:700;font-size:1rem;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 12px 28px -12px rgba(255,106,26,.9)}
 .save svg{width:22px;height:22px}
-.save:active{background:var(--navy-2)}
+.save:active{filter:brightness(.92)}
 
-h2{margin:24px 0 10px;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+h2{margin:26px 0 12px;display:flex;align-items:center;gap:12px;font-family:var(--head);font-size:.95rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--flame-2)}
+h2::before{content:"";width:26px;height:2px;background:var(--flame-grad)}
 
 .social{display:flex;flex-wrap:wrap;gap:10px}
-.soc{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:7px 16px 7px 8px;border:1px solid var(--line);border-radius:12px;font-weight:600;font-size:.92rem}
+.soc{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:7px 16px 7px 8px;border:1px solid var(--line);border-radius:12px;background:var(--tile);font-weight:600;font-size:.92rem;transition:border-color .2s}
+.soc:hover{border-color:var(--flame)}
 .soc i{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff}
 .soc svg{width:16px;height:16px}
 .fb i{background:#1877f2}.yt i{background:#e62117}.im i{background:#2e3192}
 
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.chips li{padding:5px 12px;border-radius:999px;background:var(--peach);color:var(--orange-text);font-size:.86rem;font-weight:600}
+.chips li{padding:5px 12px;border-radius:999px;background:rgba(255,106,26,.12);border:1px solid rgba(255,106,26,.3);color:#ffb27a;font-size:.86rem;font-weight:600}
 
 .details{list-style:none;margin:0;padding:0}
 .details li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .details li:last-child{border-bottom:0}
-.details svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--orange)}
+.details svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--flame)}
 .details b{display:block;font-weight:600}
 .details small{display:block;color:var(--muted);font-size:.82rem;line-height:1.45;margin-top:2px}
-.details a,.foot a{display:inline-block;padding:3px 0;text-decoration:underline;text-decoration-color:rgba(18,53,91,.25);text-underline-offset:3px}
+.details a,.foot a{display:inline-block;padding:3px 0;text-decoration:underline;text-decoration-color:rgba(255,255,255,.28);text-underline-offset:3px}
 
-.share{display:flex;flex-wrap:wrap;gap:14px 16px;align-items:center;margin-top:14px;padding:14px;border:1px solid var(--line);border-radius:16px}
+.share{display:flex;flex-wrap:wrap;gap:14px 16px;align-items:center;margin-top:16px;padding:14px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02)}
 .qr{flex:none;width:118px;height:118px;padding:8px;border-radius:12px;background:#fff;border:1px solid var(--line)}
 .qr svg{display:block;width:100%;height:100%}
 .share p{margin:0;color:var(--muted);font-size:.88rem}
-.share-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--tile);color:var(--navy);font:inherit;font-weight:700;cursor:pointer}
+.share-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:12px;background:var(--tile);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
 .share-btn svg{width:18px;height:18px}
 .share-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:8px}
 .share-actions .share-btn{flex:1 1 auto;justify-content:center;white-space:nowrap}
 .share > div:not(.qr):not(.share-actions){flex:1 1 110px}
-.share-btn.wa-send{background:#e3f7ea;color:#0b6b35}
+.share-btn.wa-send{background:rgba(37,211,102,.14);border-color:rgba(37,211,102,.35);color:#5be08a}
 .toast:empty{display:none}
 .toast{flex:1 1 100%;margin:0;text-align:center;font-size:.8rem;color:var(--muted)}
 
 .foot{max-width:440px;margin:18px auto 0;text-align:center;font-size:.8rem;color:var(--muted)}
-.foot a{text-decoration:underline;text-underline-offset:3px}
+.foot a{text-decoration:underline;text-underline-offset:3px;color:var(--flame-2)}
 
-@media(max-width:340px){.ico{width:50px;height:50px}.share{flex-direction:column;text-align:center}.share > div:not(.qr):not(.share-actions),.share-actions{flex:none;width:100%}}
+@media(max-width:360px){.actions{gap:14px 4px}.ico{width:48px;height:48px}.act{font-size:.74rem}h1{font-size:1.9rem}.share{flex-direction:column;text-align:center}.share > div:not(.qr):not(.share-actions),.share-actions{flex:none;width:100%}}
 @media(prefers-reduced-motion:reduce){.vanes{animation:none}.ico{transition:none}}
 </style>
 </head>
@@ -125,6 +169,8 @@ h2{margin:24px 0 10px;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-
       <li><a class="act" href="https://c4group.co.in/"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>Website</a></li>
       <li><a class="act" href="https://maps.app.goo.gl/HStCFHHKTVJuSprA6" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>Directions</a></li>
       <li><a class="act" href="../catalog.pdf" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></span>Catalog</a></li>
+      <li><a class="act" href="https://www.youtube.com/@C4EngineeringCo/videos" target="_blank" rel="noopener"><span class="ico yt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg></span>Videos</a></li>
+      <li><a class="act" href="https://www.youtube.com/@C4EngineeringCo/shorts" target="_blank" rel="noopener"><span class="ico yt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2" width="11" height="20" rx="3.5"/><path d="M10.5 9.5v5l3.2-2.5z" fill="currentColor" stroke="none"/></svg></span>Shorts</a></li>
     </ul>
 
     <a class="save" href="c4-engineering.vcf" download="C4 Engineering Co.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>Save Contact</a>
@@ -155,7 +201,7 @@ h2{margin:24px 0 10px;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-
     </ul>
 
     <div class="share">
-      <div class="qr" role="img" aria-label="QR code that opens this card: c4group.co.in/card"><svg viewBox="0 0 29 29" shape-rendering="crispEdges" aria-hidden="true"><path stroke="#12355b" d="M0 0.5h7m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m3 0h7m-29 1h1m5 0h1m2 0h1m1 0h3m2 0h2m2 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m3 0h2m3 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h6m1 0h1m3 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m3 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-18 1h1m3 0h1m2 0h1m1 0h1m-20 1h7m1 0h2m2 0h4m1 0h1m4 0h2m3 0h1m-29 1h3m1 0h1m6 0h3m1 0h2m1 0h2m1 0h6m1 0h1m-29 1h2m1 0h4m2 0h5m3 0h2m2 0h3m1 0h2m-27 1h4m1 0h1m2 0h1m1 0h3m2 0h2m1 0h1m1 0h4m3 0h1m-26 1h3m1 0h2m2 0h2m4 0h2m2 0h2m1 0h1m2 0h3m-26 1h2m2 0h2m1 0h1m1 0h8m1 0h2m1 0h2m1 0h2m-28 1h1m2 0h1m1 0h1m2 0h3m1 0h3m1 0h1m2 0h2m1 0h1m-22 1h2m4 0h2m2 0h3m2 0h3m2 0h1m1 0h2m2 0h1m-27 1h1m3 0h4m1 0h2m3 0h1m8 0h3m-28 1h2m1 0h3m2 0h1m1 0h1m1 0h2m1 0h1m1 0h6m1 0h5m-29 1h1m5 0h3m5 0h4m4 0h1m3 0h1m-27 1h1m4 0h1m2 0h3m4 0h1m3 0h1m2 0h2m1 0h1m2 0h1m-29 1h1m1 0h2m1 0h2m2 0h1m2 0h2m1 0h1m1 0h1m2 0h5m1 0h3m-21 1h1m1 0h1m1 0h3m5 0h1m3 0h2m1 0h2m-29 1h7m1 0h1m2 0h1m3 0h1m2 0h3m1 0h1m1 0h1m-25 1h1m5 0h1m1 0h2m2 0h2m1 0h1m3 0h2m3 0h2m1 0h2m-29 1h1m1 0h3m1 0h1m1 0h4m2 0h2m2 0h1m1 0h7m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h3m2 0h3m1 0h1m2 0h1m-27 1h1m1 0h3m1 0h1m1 0h1m2 0h4m4 0h7m1 0h1m-28 1h1m5 0h1m1 0h1m1 0h2m4 0h1m2 0h3m2 0h2m1 0h1m-28 1h7m2 0h1m1 0h1m1 0h2m1 0h2m1 0h1m4 0h1m1 0h1"/></svg></div>
+      <div class="qr" role="img" aria-label="QR code that opens this card: c4group.co.in/card"><svg viewBox="0 0 29 29" shape-rendering="crispEdges" aria-hidden="true"><path stroke="#0e0f11" d="M0 0.5h7m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m3 0h7m-29 1h1m5 0h1m2 0h1m1 0h3m2 0h2m2 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m3 0h2m3 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h6m1 0h1m3 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m3 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-18 1h1m3 0h1m2 0h1m1 0h1m-20 1h7m1 0h2m2 0h4m1 0h1m4 0h2m3 0h1m-29 1h3m1 0h1m6 0h3m1 0h2m1 0h2m1 0h6m1 0h1m-29 1h2m1 0h4m2 0h5m3 0h2m2 0h3m1 0h2m-27 1h4m1 0h1m2 0h1m1 0h3m2 0h2m1 0h1m1 0h4m3 0h1m-26 1h3m1 0h2m2 0h2m4 0h2m2 0h2m1 0h1m2 0h3m-26 1h2m2 0h2m1 0h1m1 0h8m1 0h2m1 0h2m1 0h2m-28 1h1m2 0h1m1 0h1m2 0h3m1 0h3m1 0h1m2 0h2m1 0h1m-22 1h2m4 0h2m2 0h3m2 0h3m2 0h1m1 0h2m2 0h1m-27 1h1m3 0h4m1 0h2m3 0h1m8 0h3m-28 1h2m1 0h3m2 0h1m1 0h1m1 0h2m1 0h1m1 0h6m1 0h5m-29 1h1m5 0h3m5 0h4m4 0h1m3 0h1m-27 1h1m4 0h1m2 0h3m4 0h1m3 0h1m2 0h2m1 0h1m2 0h1m-29 1h1m1 0h2m1 0h2m2 0h1m2 0h2m1 0h1m1 0h1m2 0h5m1 0h3m-21 1h1m1 0h1m1 0h3m5 0h1m3 0h2m1 0h2m-29 1h7m1 0h1m2 0h1m3 0h1m2 0h3m1 0h1m1 0h1m-25 1h1m5 0h1m1 0h2m2 0h2m1 0h1m3 0h2m3 0h2m1 0h2m-29 1h1m1 0h3m1 0h1m1 0h4m2 0h2m2 0h1m1 0h7m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h3m2 0h3m1 0h1m2 0h1m-27 1h1m1 0h3m1 0h1m1 0h1m2 0h4m4 0h7m1 0h1m-28 1h1m5 0h1m1 0h1m1 0h2m4 0h1m2 0h3m2 0h2m1 0h1m-28 1h7m2 0h1m1 0h1m1 0h2m1 0h2m1 0h1m4 0h1m1 0h1"/></svg></div>
       <div>
         <p>Scan to open this card, or send it to a customer.</p>
       </div>
@@ -169,19 +215,6 @@ h2{margin:24px 0 10px;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-
 </main>
 <p class="foot">© C4 Engineering Co · <a href="https://c4group.co.in/">c4group.co.in</a></p>
 
-<script>
-(function(){
-  var url = "https://c4group.co.in/card/", btn = document.getElementById("shareBtn"), toast = document.getElementById("toast");
-  function say(t){ toast.textContent = t; setTimeout(function(){ toast.textContent = ""; }, 3000); }
-  btn.addEventListener("click", function(){
-    var msg = "Hi, here’s our digital visiting card. Save our contact and see our services:";
-    var data = { title: "C4 Engineering Co", text: msg, url: url };
-    if (navigator.share) { navigator.share(data).catch(function(){}); return; }
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(url).then(function(){ say("Link copied"); }, function(){ location.href = "https://wa.me/?text=" + encodeURIComponent(msg + " " + url); });
-    } else { location.href = "https://wa.me/?text=" + encodeURIComponent(msg + " " + url); }
-  });
-})();
-</script>
+<script src="card.js?v=20261226" defer></script>
 </body>
 </html>

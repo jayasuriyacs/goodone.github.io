@@ -1,0 +1,4 @@
+# Keep local backups and editor files out of the public GitHub repo
+_backup/
+.vscode/launch.json
+media/README.txt
