@@ -414,7 +414,7 @@
         "@type": "BusinessAudience",
         "audienceType": "Factories, warehouses and commercial buildings"
       },
-      "url": "https://c4group.co.in/#products"
+      "url": "https://c4group.co.in/products/roof-sheet-installation/"
     },
     {
       "@type": "Product",
@@ -430,7 +430,7 @@
       "manufacturer": {
         "@id": "https://c4group.co.in/#business"
       },
-      "url": "https://c4group.co.in/#products",
+      "url": "https://c4group.co.in/products/portable-gas-cutting-machine/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -463,7 +463,7 @@
       "manufacturer": {
         "@id": "https://c4group.co.in/#business"
       },
-      "url": "https://c4group.co.in/#products",
+      "url": "https://c4group.co.in/products/cnc-gas-cutting-machine/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -498,7 +498,7 @@
       },
       "mpn": "YC-V-TB",
       "sku": "YC-V-TB",
-      "url": "https://c4group.co.in/#products",
+      "url": "https://c4group.co.in/products/turbo-ventilator/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -533,7 +533,7 @@
       },
       "mpn": "YC-V-LV",
       "sku": "YC-V-LV",
-      "url": "https://c4group.co.in/#products",
+      "url": "https://c4group.co.in/products/shed-louver-vent/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -568,7 +568,7 @@
       },
       "mpn": "YC-V-RG",
       "sku": "YC-V-RG",
-      "url": "https://c4group.co.in/#products",
+      "url": "https://c4group.co.in/products/ridge-ventilator/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -603,7 +603,7 @@
       },
       "mpn": "YC-V-EL",
       "sku": "YC-V-EL",
-      "url": "https://c4group.co.in/#products",
+      "url": "https://c4group.co.in/products/electric-ventilator/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -1094,6 +1094,10 @@ section{position:relative}
 .specs span:first-child{color:var(--steel)}
 .specs span:last-child{color:var(--text);font-weight:500;text-align:right}
 .product .btn{margin-top:auto;align-self:flex-start}
+.product-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.product-actions .btn{margin-top:0}
+.product h3 a:hover{color:var(--flame-2)}
+.all-products{margin-top:40px;display:flex;justify-content:center}
 /* 3D tilt (pointer devices) */
 [data-tilt]{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .6s var(--ease),opacity .9s var(--ease),translate .9s var(--ease),border-color .35s,box-shadow .35s}
 [data-tilt].tilting{transition:transform .1s linear,opacity .9s var(--ease),translate .9s var(--ease),border-color .35s,box-shadow .35s}
@@ -1553,6 +1557,7 @@ tbody td:first-child{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace
       </article>
 
     </div>
+    <div class="all-products reveal"><a class="btn btn-ghost" href="products/">View all products &amp; details</a></div>
   </div>
 </section>
 
@@ -1581,10 +1586,10 @@ tbody td:first-child{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace
         <div class="product-media"><span class="product-tag">Machines</span><span class="product-no" aria-hidden="true">01</span>
           <img src="images/portable-machine.svg" alt="Portable gas cutting machine on track" loading="lazy" decoding="async" width="800" height="550"></div>
         <div class="product-body">
-          <h3>Portable Gas Cutting Machine</h3>
+          <h3><a href="products/portable-gas-cutting-machine/">Portable Gas Cutting Machine</a></h3>
           <p class="product-desc">Lightweight track-mounted cutter for straight, bevel and circle cuts on site.</p>
           <ul class="specs"><li><span>Cutting</span><span>5 – 100 mm</span></li><li><span>Speed</span><span>50 – 750 mm/min</span></li><li><span>Bevel</span><span>0 – 45°</span></li></ul>
-          <button class="btn btn-primary btn-sm" data-enquire="Gas Cutting Machines (Portable)">Enquire</button>
+          <div class="product-actions"><button class="btn btn-primary btn-sm" data-enquire="Gas Cutting Machines (Portable)">Enquire</button><a class="btn btn-ghost btn-sm" href="products/portable-gas-cutting-machine/">Details</a></div>
         </div>
       </article>
 
@@ -1592,10 +1597,10 @@ tbody td:first-child{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace
         <div class="product-media"><span class="product-tag">Machines</span><span class="product-no" aria-hidden="true">02</span>
           <img src="images/cnc-machine.svg" alt="CNC gantry gas and plasma cutting machine" loading="lazy" decoding="async" width="800" height="550"></div>
         <div class="product-body">
-          <h3>CNC Gas Cutting Machine</h3>
+          <h3><a href="products/cnc-gas-cutting-machine/">CNC Gas Cutting Machine</a></h3>
           <p class="product-desc">Gantry-type CNC oxy-fuel / plasma cutter for high-volume profile cutting of steel plates.</p>
           <ul class="specs"><li><span>Bed</span><span>1.5 × 3 m – 4 × 12 m</span></li><li><span>Cutting</span><span>6 – 200 mm</span></li><li><span>Accuracy</span><span>± 0.5 mm</span></li></ul>
-          <button class="btn btn-primary btn-sm" data-enquire="Gas Cutting Machines (CNC)">Enquire</button>
+          <div class="product-actions"><button class="btn btn-primary btn-sm" data-enquire="Gas Cutting Machines (CNC)">Enquire</button><a class="btn btn-ghost btn-sm" href="products/cnc-gas-cutting-machine/">Details</a></div>
         </div>
       </article>
 
@@ -1604,10 +1609,10 @@ tbody td:first-child{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace
         <div class="product-media"><span class="product-tag">Ventilation</span><span class="product-no" aria-hidden="true">03</span>
           <img src="images/turbo-ventilator.svg" alt="Stainless steel turbo ventilator on a metal roof" loading="lazy" decoding="async" width="800" height="550"></div>
         <div class="product-body">
-          <h3>Turbo Ventilator</h3>
+          <h3><a href="products/turbo-ventilator/">Turbo Ventilator</a></h3>
           <p class="product-desc">Improve ventilation, reduce heat and enhance energy efficiency.</p>
           <ul class="specs"><li><span>Power</span><span>Wind-driven, no electricity</span></li><li><span>Material</span><span>Stainless steel / Aluminium</span></li><li><span>Use</span><span>Factories, sheds, warehouses</span></li></ul>
-          <button class="btn btn-primary btn-sm" data-enquire="Turbo Ventilator">Enquire</button>
+          <div class="product-actions"><button class="btn btn-primary btn-sm" data-enquire="Turbo Ventilator">Enquire</button><a class="btn btn-ghost btn-sm" href="products/turbo-ventilator/">Details</a></div>
         </div>
       </article>
 
@@ -1615,10 +1620,10 @@ tbody td:first-child{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace
         <div class="product-media"><span class="product-tag">Roofing</span><span class="product-no" aria-hidden="true">04</span>
           <img src="images/roof-sheet.svg" alt="Blue and white corrugated roofing sheets being installed" loading="lazy" decoding="async" width="800" height="550"></div>
         <div class="product-body">
-          <h3>Roof Sheet Installation</h3>
+          <h3><a href="products/roof-sheet-installation/">Roof Sheet Installation</a></h3>
           <p class="product-desc">Expert installation of all types of roofing sheets with precision and quality.</p>
           <ul class="specs"><li><span>Sheets</span><span>Metal / Polycarbonate / FRP</span></li><li><span>Service</span><span>New roofs &amp; replacement</span></li><li><span>Use</span><span>Industrial &amp; commercial</span></li></ul>
-          <button class="btn btn-primary btn-sm" data-enquire="Roof Sheet Installation">Enquire</button>
+          <div class="product-actions"><button class="btn btn-primary btn-sm" data-enquire="Roof Sheet Installation">Enquire</button><a class="btn btn-ghost btn-sm" href="products/roof-sheet-installation/">Details</a></div>
         </div>
       </article>
 
@@ -1626,10 +1631,10 @@ tbody td:first-child{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace
         <div class="product-media"><span class="product-tag">Ventilation</span><span class="product-no" aria-hidden="true">05</span>
           <img src="images/louver-vent.svg" alt="Metal louver vent on a blue shed wall" loading="lazy" decoding="async" width="800" height="550"></div>
         <div class="product-body">
-          <h3>Shed Louver Vent</h3>
+          <h3><a href="products/shed-louver-vent/">Shed Louver Vent</a></h3>
           <p class="product-desc">Enhances natural ventilation and keeps your shed cool and comfortable.</p>
           <ul class="specs"><li><span>Type</span><span>Fixed-blade wall louver</span></li><li><span>Finish</span><span>Galvanised / Powder-coated</span></li><li><span>Sizes</span><span>Made to order</span></li></ul>
-          <button class="btn btn-primary btn-sm" data-enquire="Shed Louver Vent">Enquire</button>
+          <div class="product-actions"><button class="btn btn-primary btn-sm" data-enquire="Shed Louver Vent">Enquire</button><a class="btn btn-ghost btn-sm" href="products/shed-louver-vent/">Details</a></div>
         </div>
       </article>
 
@@ -1637,10 +1642,10 @@ tbody td:first-child{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace
         <div class="product-media"><span class="product-tag">Ventilation</span><span class="product-no" aria-hidden="true">06</span>
           <img src="images/ridge-ventilator.svg" alt="Continuous ridge ventilator along a metal roof" loading="lazy" decoding="async" width="800" height="550"></div>
         <div class="product-body">
-          <h3>Ridge Ventilator</h3>
+          <h3><a href="products/ridge-ventilator/">Ridge Ventilator</a></h3>
           <p class="product-desc">Continuous ridge ventilation for better airflow and heat exhaust.</p>
           <ul class="specs"><li><span>Type</span><span>Continuous ridge vent</span></li><li><span>Power</span><span>Natural, no electricity</span></li><li><span>Fit</span><span>Metal sheet roofs</span></li></ul>
-          <button class="btn btn-primary btn-sm" data-enquire="Ridge Ventilator">Enquire</button>
+          <div class="product-actions"><button class="btn btn-primary btn-sm" data-enquire="Ridge Ventilator">Enquire</button><a class="btn btn-ghost btn-sm" href="products/ridge-ventilator/">Details</a></div>
         </div>
       </article>
 
@@ -1648,10 +1653,10 @@ tbody td:first-child{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace
         <div class="product-media"><span class="product-tag">Ventilation</span><span class="product-no" aria-hidden="true">07</span>
           <img src="images/electric-ventilator.svg" alt="Wall-mounted electric exhaust fan ventilator" loading="lazy" decoding="async" width="800" height="550"></div>
         <div class="product-body">
-          <h3>Electric Ventilators</h3>
+          <h3><a href="products/electric-ventilator/">Electric Ventilators</a></h3>
           <p class="product-desc">Powerful and reliable ventilation for industrial and commercial applications.</p>
           <ul class="specs"><li><span>Type</span><span>Wall / roof exhaust fans</span></li><li><span>Power</span><span>Single / three phase</span></li><li><span>Use</span><span>Industrial &amp; commercial</span></li></ul>
-          <button class="btn btn-primary btn-sm" data-enquire="Electric Ventilators">Enquire</button>
+          <div class="product-actions"><button class="btn btn-primary btn-sm" data-enquire="Electric Ventilators">Enquire</button><a class="btn btn-ghost btn-sm" href="products/electric-ventilator/">Details</a></div>
         </div>
       </article>
 
@@ -2051,9 +2056,13 @@ tbody td:first-child{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace
       <div>
         <h4>Products</h4>
         <ul>
-          <li><a href="#products" data-filter-link="machines">Cutting Machines</a></li>
-          <li><a href="#products" data-filter-link="ventilation">Ventilators</a></li>
-          <li><a href="#products" data-filter-link="roofing">Roof Sheet Installation</a></li>
+          <li><a href="products/portable-gas-cutting-machine/">Portable Gas Cutting Machine</a></li>
+          <li><a href="products/cnc-gas-cutting-machine/">CNC Gas Cutting Machine</a></li>
+          <li><a href="products/turbo-ventilator/">Turbo Ventilator</a></li>
+          <li><a href="products/roof-sheet-installation/">Roof Sheet Installation</a></li>
+          <li><a href="products/shed-louver-vent/">Shed Louver Vent</a></li>
+          <li><a href="products/ridge-ventilator/">Ridge Ventilator</a></li>
+          <li><a href="products/electric-ventilator/">Electric Ventilators</a></li>
         </ul>
       </div>
       <div>
