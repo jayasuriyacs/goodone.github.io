@@ -328,3 +328,4 @@ html{scroll-behavior:auto}
 @media(max-width:640px){.table-wrap tr td:last-child{border-bottom:0}}
 .area-group h4{margin:0 0 10px;font-family:var(--font-head);font-weight:600;font-size:.95rem;letter-spacing:.16em;text-transform:uppercase;color:var(--flame-2)}
 .hours td:last-child{text-align:right;color:var(--text-dim)}
+@keyframes sweep{from{background-position:130% 0}to{background-position:-30% 0}}
