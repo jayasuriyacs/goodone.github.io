@@ -91,6 +91,7 @@
     var heads = $$("[data-split]");
     if(reduceMotion || !heads.length) return;
     function split(el){
+      if(el.classList.contains("split")) return;   // already split in the HTML (hero headline)
       var idx = 0;
       (function walk(node, inFlame){
         Array.prototype.slice.call(node.childNodes).forEach(function(ch){
