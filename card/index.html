@@ -21,10 +21,13 @@
 <meta property="og:title" content="C4 Engineering Co | Digital Visiting Card">
 <meta property="og:description" content="Roofing, roof ventilation and gas cutting machines in Coimbatore, Tamil Nadu and Kerala. Tap to call, WhatsApp or save our contact.">
 <meta property="og:url" content="https://c4group.co.in/card/">
-<meta property="og:image" content="https://c4group.co.in/images/logo-512.png">
-<meta property="og:image:width" content="512">
-<meta property="og:image:height" content="512">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://c4group.co.in/images/og-c4.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="C4 Engineering Co logo">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://c4group.co.in/images/og-c4.jpg">
 <meta name="twitter:title" content="C4 Engineering Co | Digital Visiting Card">
 <meta name="twitter:description" content="Call, WhatsApp, watch our videos and Shorts, or save our contact. Roofing, ventilators and gas cutting machines in Coimbatore.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -140,11 +143,27 @@ h2::before{content:"";width:26px;height:2px;background:var(--flame-grad)}
 .foot{max-width:440px;margin:18px auto 0;text-align:center;font-size:.8rem;color:var(--muted)}
 .foot a{text-decoration:underline;text-underline-offset:3px;color:var(--flame-2)}
 
+/* Live background + entrance */
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;display:block;pointer-events:none}
+.card,.foot{position:relative;z-index:1}
+.card{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px) scale(.985)}to{opacity:1;transform:none}}
+.actions li{animation:pop .55s cubic-bezier(.2,.9,.3,1.2) both}
+.actions li:nth-child(1){animation-delay:.35s}.actions li:nth-child(2){animation-delay:.41s}.actions li:nth-child(3){animation-delay:.47s}.actions li:nth-child(4){animation-delay:.53s}
+.actions li:nth-child(5){animation-delay:.59s}.actions li:nth-child(6){animation-delay:.65s}.actions li:nth-child(7){animation-delay:.71s}.actions li:nth-child(8){animation-delay:.77s}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.8)}to{opacity:1;transform:none}}
+.save{animation:pop .55s .85s cubic-bezier(.2,.9,.3,1.2) both}
+.head::before{content:"";position:absolute;inset:0;background:radial-gradient(circle 240px at var(--mx,50%) var(--my,35%),rgba(255,170,90,.2),transparent 70%);opacity:0;transition:opacity .4s;pointer-events:none}
+.head:hover::before{opacity:1}
+.card{background:rgba(19,20,23,.8);-webkit-backdrop-filter:blur(12px) saturate(1.25);backdrop-filter:blur(12px) saturate(1.25);box-shadow:0 30px 90px -30px rgba(255,106,26,.45),0 0 0 1px rgba(255,106,26,.12),0 20px 50px -20px rgba(0,0,0,.85)}
+.head{background:radial-gradient(ellipse 80% 70% at 50% 110%,rgba(255,106,26,.34),transparent 70%),linear-gradient(180deg,rgba(26,28,32,.5),rgba(15,16,18,.5))}
+
 @media(max-width:360px){.actions{gap:14px 4px}.ico{width:48px;height:48px}.act{font-size:.74rem}h1{font-size:1.9rem}.share{flex-direction:column;text-align:center}.share > div:not(.qr):not(.share-actions),.share-actions{flex:none;width:100%}}
-@media(prefers-reduced-motion:reduce){.vanes{animation:none}.ico{transition:none}}
+@media(prefers-reduced-motion:reduce){.vanes{animation:none}.ico{transition:none}.card,.actions li,.save{animation:none}}
 </style>
 </head>
 <body>
+<canvas id="bg" aria-hidden="true"></canvas>
 <main class="card">
   <header class="head">
     <svg class="mark" viewBox="0 0 100 100" role="img" aria-label="C4 Engineering Co logo">
